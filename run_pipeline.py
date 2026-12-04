@@ -87,7 +87,7 @@ from scipy.stats import zscore
 # 1. CONFIGURATION
 # =======================================================
 raw_dataset_url = "https://raw.githubusercontent.com/Ritwik240/Weather-Dataset/refs/heads/main/Unified_Weather_Dataset_Latest.json"
-OFFICIAL_DATASET_HASH = "469d49347eb8b3934e090023751c77becd4a813914371adb266c4356c90ed408"
+OFFICIAL_DATASET_HASH = "4f035c4717dd4bf2af1bd36ebad4dee5248c7e630979d0270e4e710e7433eb9e"
 
 # =======================================================
 # 2. HASH CHECK FUNCTION
