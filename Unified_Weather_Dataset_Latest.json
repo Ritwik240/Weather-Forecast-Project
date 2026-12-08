@@ -34826,34 +34826,34 @@
     {
         "Date":"2026-12-02T00:00:00.000",
         "UV_Index":1.59,
-        "Temperature_C":17.8,
-        "Humidity_%":71.0,
+        "Temperature_C":18.31,
+        "Humidity_%":58.58,
         "Rainfall_mm":0.0,
-        "WindSpeed_m\/s":2.5
+        "WindSpeed_m\/s":1.82
     },
     {
         "Date":"2026-12-03T00:00:00.000",
         "UV_Index":1.59,
-        "Temperature_C":17.7,
-        "Humidity_%":74.0,
+        "Temperature_C":18.055,
+        "Humidity_%":63.4,
         "Rainfall_mm":0.0,
-        "WindSpeed_m\/s":2.7
+        "WindSpeed_m\/s":2.035
     },
     {
         "Date":"2026-12-04T00:00:00.000",
         "UV_Index":1.59,
-        "Temperature_C":17.2,
-        "Humidity_%":73.0,
+        "Temperature_C":17.365,
+        "Humidity_%":59.62,
         "Rainfall_mm":0.0,
-        "WindSpeed_m\/s":3.2
+        "WindSpeed_m\/s":2.475
     },
     {
         "Date":"2026-12-05T00:00:00.000",
         "UV_Index":1.59,
-        "Temperature_C":17.9,
-        "Humidity_%":76.0,
+        "Temperature_C":17.83,
+        "Humidity_%":64.195,
         "Rainfall_mm":0.0,
-        "WindSpeed_m\/s":4.4
+        "WindSpeed_m\/s":3.245
     },
     {
         "Date":"2026-12-06T00:00:00.000",
@@ -34862,5 +34862,13 @@
         "Humidity_%":75.0,
         "Rainfall_mm":0.0,
         "WindSpeed_m\/s":5.6
+    },
+    {
+        "Date":"2026-12-07T00:00:00.000",
+        "UV_Index":1.59,
+        "Temperature_C":16.9,
+        "Humidity_%":65.0,
+        "Rainfall_mm":0.0,
+        "WindSpeed_m\/s":9.3
     }
 ]
