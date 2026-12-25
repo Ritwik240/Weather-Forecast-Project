@@ -34986,10 +34986,10 @@
     {
         "Date":"2026-12-22T00:00:00.000",
         "UV_Index":1.56,
-        "Temperature_C":16.6,
-        "Humidity_%":86.0,
+        "Temperature_C":17.25,
+        "Humidity_%":68.835,
         "Rainfall_mm":0.0,
-        "WindSpeed_m\/s":3.3
+        "WindSpeed_m\/s":2.705
     },
     {
         "Date":"2026-12-23T00:00:00.000",
@@ -34998,5 +34998,13 @@
         "Humidity_%":88.0,
         "Rainfall_mm":0.0,
         "WindSpeed_m\/s":2.6
+    },
+    {
+        "Date":"2026-12-24T00:00:00.000",
+        "UV_Index":1.56,
+        "Temperature_C":17.4,
+        "Humidity_%":85.0,
+        "Rainfall_mm":0.0,
+        "WindSpeed_m\/s":6.0
     }
 ]
